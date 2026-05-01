@@ -44,7 +44,7 @@ Dataset used:
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/yourusername/T20I-Innings-Score-Predictor.git
+git clone https://github.com/Nitheeshsiddegowda/T20I-Innings-Score-Predictor.git
 cd T20I-Innings-Score-Predictor
 ```
 
